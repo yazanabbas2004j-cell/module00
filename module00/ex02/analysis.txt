@@ -1,0 +1,43 @@
+
+Based on the two documents you provided (the Housing Code and the tenancy agreement), here are the answers in the exact requested structure.
+
+1. NOTICE PERIOD IN THE LEASE
+
+- The lease requires a notice period of THREE (3) MONTHS.
+- Reference: Article 6.1 of the tenancy agreement.
+
+2. REDUCED NOTICE PERIOD
+
+- Possible: YES.
+- Reason(s):
+  1. The flat is located in Light City, which is classified as a high-demand rental area.
+  2. The tenant is relocating because of their employer (Lumio is moving its headquarters to Magrathea).
+- Article(s) of the Housing Code:
+  - Article L-213, paragraph 1°: The home is located in a high-demand rental area.
+  - Article L-213, paragraph 2°: The tenant is relocated by their employer.
+- The reduced notice period is ONE MONTH.
+- Proof of the employer's relocation must be provided with the notice letter.
+
+3. EARLIEST DEPARTURE
+
+- Letter sent: 7 December 7412.
+- Estimated receipt by the landlord: 0 days (delivered by hand against a signed receipt).
+- Earliest possible departure: 7 January 7413.
+- Compatible with the move in 5 weeks: YES.
+- Explanation:
+  The Housing Code allows a reduced notice period of one month because the tenant is relocating for professional reasons and lives in a high-demand rental area. The notice period starts when the landlord receives the letter (Article L-214). Therefore, if the landlord receives the letter on 7 December 7412, the tenant can leave on 7 January 7413 without paying additional rent after that date. The move in five weeks (11 January 7413) is compatible with this deadline.
+
+4. FORBIDDEN CLAUSES
+
+| Lease clause (article) | What it says | Housing Code article that forbids it |
+|---|---|---|
+| Article 4.1 – Method of payment | Requires the tenant to pay rent exclusively by direct debit. | Article L-220 (a) |
+| Article 4.2 – Late payment | Imposes a penalty of 10% of the rent for every week of delay. | Article L-220 (b) |
+| Article 7.3 – Insurance | Requires the tenant to use an insurance company chosen by the landlord (Vogon Insurance). | Article L-220 (d) |
+| Article 7.5 – Pets | Completely forbids keeping any pets in the home. | Article L-220 (c) |
+
+Important: The lease's three-month notice clause does not remove your legal right to the reduced one-month notice period under Article L-213.
+
+The forbidden clauses are considered unwritten and have no legal effect under Article L-220.
+
+Sources: Housing Code Articles L-210, L-213, L-214 and L-220; tenancy agreement pages 1–2.

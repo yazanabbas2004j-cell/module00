@@ -1,0 +1,146 @@
+MESSAGE 1
+- Tool used:Chatgpt 
+- Original prompt:
+write me an email for my boss
+- Result:
+Of course! What would you like to tell your boss?
+
+For example:
+- Request a meeting.
+- Report a problem at work.
+- Ask for a day off.
+- Give a project update.
+- Discuss an important issue.
+Tell me the purpose of the email, and I'll write it in professional English
+
+- Improved prompt:
+for more context 
+
+im Project manager at Lumio, a 40-person company that makes lamps and
+light fittings
+lumio is moving its headquarters to the planet Magrathea, and you have
+decided to follow: you are moving in 5 weeks
+im in charge of launching the AUBE range of lamps for the client
+Bazar Betelgeuse, a chain of 35 shops, planned in 6 weeks. Nothing
+is going to plan
+This whole universe is fictional
+The whole story starts today, the current year is 7419
+
+i need the email for my boss Marek to cheack how Lumio's move to Magrathea will work (exact date and
+time, what everyone has to prepare, what is covered…)
+
+- Result:
+
+Dear Marek,
+
+I hope you are doing well.
+
+As Lumio's relocation to Magrathea is approaching, I would like to clarify a few details to help me prepare for the move.
+
+Could you please confirm the exact date and time of the relocation, what employees are expected to prepare in advance, and what expenses or arrangements will be covered by the company?
+
+I would also appreciate some information about the moving process, including accommodation, transportation, and any support available to employees and their families.
+
+Having these details in advance would help me organize my personal arrangements and ensure a smooth transition.
+
+Thank you for your time and assistance. I look forward to hearing from you.
+
+Best regards,  
+Aragon  
+Project Manager  
+Lumio
+
+- What made the difference:
+1. in the first prompt the Ai doesnt know the details and give me generic answer about the email and it give me also generic about email 
+2. the Improvement Prompt i declare the life and more details to provide more aqurate answer
+so it generate the email and sorted with email standard  
+
+----------------------------------------------------------------------------
+MESSAGE 2
+- Tool used: Chatgpt 
+- Original prompt: dinner idea
+- Result:
+
+Here are 5 easy dinner ideas for your family of 4 (2 adults and 2 children aged 9 and 6):
+1. Chicken Alfredo Pasta 
+ Creamy pasta with chicken and Parmesan cheese.
+2. Homemade Chicken Burgers 
+ Chicken burgers with fries and fresh vegetables.
+3. Beef Tacos 
+ Tortillas filled with seasoned beef, cheese, lettuce and tomatoes.
+4. Chicken Fried Rice 
+ Rice with chicken, eggs and mixed vegetables.
+5. Homemade Pizza 
+ Pizza with cheese, tomato sauce and your family's favourite toppings.
+ My recommendation: Chicken Alfredo Pasta. It's quick, filling and usually popular with children.
+
+- Improved prompt:
+
+context 
+a meal for your household of 4, including 2 children, quick to make between two moving
+boxes; 
+
+i live with my partner and my 2 children, aged 9 and 6. 4 people
+at the table
+
+- Result:
+
+
+Since you're moving to Magrathea in five weeks, you need something quick, easy, and suitable for two children.
+Dinner idea: Quick Chicken Wraps 🌯
+- People: 4 (2 adults and 2 children).
+- Preparation time: 15–20 minutes.
+- Ingredients: Tortillas, cooked chicken, cheese, lettuce, tomatoes, and garlic sauce.
+- Preparation: Heat the chicken, fill the tortillas with the ingredients, roll them up, and serve.
+Why this meal?
+- Quick to prepare between unpacking boxes.
+- Easy to eat without needing many dishes.
+- Suitable for children aged 9 and 6.
+- Requires very little kitchen equipment.
+Bonus: Serve with ready-made fries or fresh fruit.
+
+
+- What made the difference:
+1. i didnt declare the number of family and any of information about them so it give me generic solution and it figures answer 
+2. in the Improved prompt it give me direct and quarcy answer cause it know more details and info about the family number and ages and explain to me why this meal and give me best solution  
+--------------------------------------------------------------------------------
+MESSAGE 3
+- Tool used: Chatgpt 
+- Original prompt: explain pensions
+- Result:
+A pension is money that a person receives regularly after they retire from working.
+
+During their working years, employees and sometimes employers contribute money to a pension fund. When the employee reaches retirement age, they receive regular payments to help cover their living expenses.
+
+Example: Imagine you work for 40 years. Every month, you and your employer contribute money to your pension fund. When you retire, you receive a monthly pension to help pay for food, housing, and other expenses.
+- Improved prompt:
+
+explain pension to  my 9-year-old, who is asking you why their grandmother
+doesn't work any more. 
+make it simple enough for a kids to understand it
+
+- Result:
+
+Imagine your grandmother worked for many, many years. Every day, she went to work and earned money to help pay for her needs.
+
+Now she is older, so she has decided to stop working and enjoy her free time with her family.
+
+But how does she get money if she doesn't work anymore?
+
+That's where a pension comes in!
+
+A pension is money that people receive regularly after they stop working because they are older or retired.
+
+Think of it like a savings box. While people work, they put some money into it. When they retire, they receive money from that box to help them buy food, pay bills, and enjoy life.
+
+So, your grandmother doesn't need to work anymore because she is retired, and her pension helps her pay for the things she needs. 😊
+
+- What made the difference:
+1. the f1 prompt it give the prompt to all people as public without any illustration and doesnt know 
+what im asking or for who im asking
+ 
+ 2. the improve prompt  
+    give me with different observation and diff way and scope answer for who or for what and targeted age 
+
+
+
