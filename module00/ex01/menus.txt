@@ -1,81 +1,104 @@
 FOOD SPOTTED IN THE FRIDGE
-- Skyr yoghurt.
-- Strawberries.
-- Grapes.
-- Pineapple chunks.
-- Apples and other yellow/orange fruits.
-- Milk.
-- Almond milk (excluded from meals).
-- Orange juice.
-- Eggs.
-- Ham and sliced cold cuts.
-- Cheese slices and blocks.
-- St Môret cream cheese.
-- Other yoghurt and dairy products.
-- Lettuce and mixed leafy greens.
-- Shredded carrots.
-- Whole carrots.
-- Cherry tomatoes.
-- Red and green bell peppers.
-- Olives.
-- Pickles.
-- Prepared vegetable and mixed salads.
-- Mustard.
-- Ketchup.
-- Mayonnaise.
-- Pesto (excluded from all meals).
-- Other jars and spreads (ingredients to be checked).
-- Coca-Cola.
-- Still and sparkling water.
+
+- Skyr yogurt
+- Fresh strawberries
+- Eggs
+- Sliced ham / cold cuts
+- Cheese slices
+- Cream cheese (St Môret)
+- Other cheese and dairy spreads
+- Fresh lettuce and salad leaves
+- Cherry tomatoes
+- Grated carrots
+- Fresh carrots
+- Red and green bell peppers
+- Green vegetables (possibly spinach or salad leaves)
+- Green and black olives
+- Pickles
+- Prepared vegetable and potato salads
+- Prepared pasta or mixed salad
+- Apples
+- Oranges
+- Lemons
+- Other fresh fruit
+- Milk
+- Almond milk
+- Orange juice
+- Ketchup
+- Mayonnaise
+- Mustard
+- Pickled vegetables
+- Various sauces and condiments
+- Jam and other spreads
+- Bottled water
+- Sparkling water
+- Cola
+
+HOUSEHOLD TASTES AND HABITS
+
+- The family enjoys simple Mediterranean-style meals.
+- Adults enjoy cheese, vegetables, pasta and eggs.
+- Children prefer mild flavours and familiar dishes.
+- Avoid spicy food.
+- Meals should be quick, affordable and easy to prepare.
+- Prefer using fresh ingredients already available in the fridge.
+- The guest joining on Day 3 must have a completely nut-free dinner.
+- Avoid adding nuts or almond-based ingredients to any dinner.
 
 DINNERS FOR THE NEXT 5 DAYS
 
 | Day | Dish | People | Fridge items used | Preparation time |
 |-------|------|--------|-------------------|------------------|
-| Day 1 | Ham and cheese quesadillas with fresh salad | 4 | Ham, cheese, lettuce, cherry tomatoes, carrots | 20 minutes |
-| Day 2 | Creamy tomato and cheese pasta with fresh salad | 4 | Cherry tomatoes, St Môret, cheese, lettuce | 25 minutes |
-| Day 3 | Chicken and vegetable rice with peppers and carrots | 5 | Red and green peppers, carrots, cherry tomatoes | 30 minutes |
-| Day 4 | Cheese and vegetable omelette with fresh salad and fruit | 4 | Eggs, cheese, peppers, lettuce, carrots, strawberries | 20 minutes |
-| Day 5 | Loaded baked potatoes with ham, cheese and fresh salad | 4 | Ham, cheese, lettuce, cherry tomatoes, carrots, yoghurt | 30 minutes |
+| Day 1 | Ham and cheese omelette with fresh garden salad and fruit | 4 | Eggs, ham, cheese, lettuce, cherry tomatoes, grated carrots, Skyr and strawberries | 20 minutes |
+| Day 2 | Creamy ham and tomato pasta with cheese and a side salad | 4 | Ham, cream cheese, cherry tomatoes, lettuce, cheese and salad vegetables | 25 minutes |
+| Day 3 | Nut-free shakshuka with eggs, tomatoes and bell peppers, served with bread, olives and fresh salad | 5 | Eggs, bell peppers, cherry tomatoes, cheese, olives, lettuce and carrots | 30 minutes |
+| Day 4 | Ham and cheese vegetable wraps with lettuce, grated carrots and tomatoes, served with yogurt and fruit | 4 | Ham, cheese, lettuce, carrots, cherry tomatoes, Skyr, strawberries and apples | 20 minutes |
+| Day 5 | Homemade vegetable and egg fried rice with carrots, bell peppers and a mild soy sauce seasoning | 4 | Eggs, carrots, red and green bell peppers, cherry tomatoes and available vegetables | 25 minutes |
 
 SHOPPING LIST
 
-Aisle: Bakery and wraps
+Aisle: Bakery
 | Item | Estimated price (JOD) |
 |------|------------------------------------|
-| Tortilla wraps (1 pack) | 1.50 |
+| Pita bread (2 packs) | 1.00 |
+| Tortilla wraps (1 pack) | 1.25 |
 
-Aisle: Meat and poultry
+Aisle: Pasta and Rice
 | Item | Estimated price (JOD) |
 |------|------------------------------------|
-| Boneless chicken (1 kg) | 5.50 |
+| Pasta (500 g) | 0.85 |
+| Rice (1 kg) | 1.25 |
 
-Aisle: Dry food and pasta
+Aisle: Canned Goods
 | Item | Estimated price (JOD) |
 |------|------------------------------------|
-| Pasta (500 g) | 0.70 |
-| Rice (1 kg) | 1.60 |
+| Chopped tomatoes (2 cans) | 1.00 |
 
-Aisle: Vegetables
+Aisle: Fresh Produce
 | Item | Estimated price (JOD) |
 |------|------------------------------------|
-| Potatoes (2 kg) | 1.50 |
-| Onions (1 kg) | 0.75 |
+| Onions (1 kg) | 0.60 |
 | Garlic (1 bulb) | 0.25 |
-| Lemons (3) | 0.60 |
 
-Aisle: Canned food and sauces
+Aisle: Dairy and Eggs
 | Item | Estimated price (JOD) |
 |------|------------------------------------|
-| Tomato passata (500 g) | 0.75 |
+| Eggs (1 dozen) | 1.50 |
 
-Aisle: Cooking ingredients
+Aisle: Sauces and Condiments
 | Item | Estimated price (JOD) |
 |------|------------------------------------|
-| Cooking oil (1 L) | 2.25 |
-| Salt | 0.20 |
-| Black pepper | 0.60 |
-| Paprika | 0.45 |
-| Ground cumin | 0.40 |
+| Mild soy sauce (1 small bottle) | 1.25 |
 
-Total: 16.85 JOD
+TOTAL: 8.95 JOD
+
+BUDGET CHECK
+
+- Maximum budget: 46.18 JOD (equivalent to €60).
+- Estimated shopping cost: 8.95 JOD.
+- Remaining budget: 37.23 JOD.
+- Budget respected: YES.
+
+IMPORTANT NOTE FOR DAY 3
+
+The guest's dinner is prepared without nuts or almond-based ingredients. Do not use almond milk, nut-based sauces or pesto. Check ingredient labels on packaged products to ensure they contain no nuts. Use clean cooking utensils and preparation surfaces.
