@@ -1,7 +1,7 @@
 MESSAGE 1
 - Tool used:Chatgpt 
 - Original prompt:
-write me an email for my boss
+"write me an email for my boss"
 - Result:
 Of course! What would you like to tell your boss?
 
@@ -14,7 +14,7 @@ For example:
 Tell me the purpose of the email, and I'll write it in professional English
 
 - Improved prompt:
-for more context 
+"for more context 
 
 im Project manager at Lumio, a 40-person company that makes lamps and
 light fittings
@@ -27,7 +27,7 @@ This whole universe is fictional
 The whole story starts today, the current year is 7419
 
 i need the email for my boss Marek to cheack how Lumio's move to Magrathea will work (exact date and
-time, what everyone has to prepare, what is covered…)
+time, what everyone has to prepare, what is covered…)"
 
 - Result:
 
@@ -58,7 +58,7 @@ so it generate the email and sorted with email standard
 ----------------------------------------------------------------------------
 MESSAGE 2
 - Tool used: Chatgpt 
-- Original prompt: dinner idea
+- Original prompt: "dinner idea"
 - Result:
 
 Here are 5 easy dinner ideas for your family of 4 (2 adults and 2 children aged 9 and 6):
@@ -76,12 +76,12 @@ Here are 5 easy dinner ideas for your family of 4 (2 adults and 2 children aged 
 
 - Improved prompt:
 
-context 
+"context 
 a meal for your household of 4, including 2 children, quick to make between two moving
 boxes; 
 
 i live with my partner and my 2 children, aged 9 and 6. 4 people
-at the table
+at the table"
 
 - Result:
 
@@ -106,7 +106,7 @@ Bonus: Serve with ready-made fries or fresh fruit.
 --------------------------------------------------------------------------------
 MESSAGE 3
 - Tool used: Chatgpt 
-- Original prompt: explain pensions
+- Original prompt: "explain pensions"
 - Result:
 A pension is money that a person receives regularly after they retire from working.
 
@@ -115,9 +115,9 @@ During their working years, employees and sometimes employers contribute money t
 Example: Imagine you work for 40 years. Every month, you and your employer contribute money to your pension fund. When you retire, you receive a monthly pension to help pay for food, housing, and other expenses.
 - Improved prompt:
 
-explain pension to  my 9-year-old, who is asking you why their grandmother
+"explain pension to  my 9-year-old, who is asking you why their grandmother
 doesn't work any more. 
-make it simple enough for a kids to understand it
+make it simple enough for a kids to understand it"
 
 - Result:
 
