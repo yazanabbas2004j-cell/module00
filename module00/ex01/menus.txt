@@ -1,56 +1,89 @@
-HOUSEHOLD TASTES AND HABITS USED
-The family prefers simple Mediterranean-style dinners, mild seasoning, and familiar child-friendly flavours. They enjoy cheese, pasta, eggs, chicken and fresh vegetables. Keep spicy seasonings and sauces optional or served separately.
-
 FOOD SPOTTED IN THE FRIDGE
-- Dairy: Skyr, several yoghurt/dairy cups, soft cheese (including St Môret), other cheese blocks/slices, cow's milk, and almond drink.
-- Eggs: a carton of eggs in the fridge door.
-- Meat: packaged ham or other sliced cold cuts (the exact type/label is not fully clear).
-- Vegetables: leafy salad greens/lettuce, shredded and whole carrots, cherry tomatoes, and red/green bell peppers.
-- Fruit: strawberries, grapes, pineapple chunks, and other fresh fruit that appears to include apples/pears and citrus.
-- Prepared foods: a few tubs of prepared/mixed salads (contents not fully identifiable).
-- Jars and condiments: olives or pickles, preserves/jam, mustard, ketchup, mayonnaise, and other sauces/spreads. One jar may be pesto; check its label because pesto can contain nuts.
-- Drinks: orange juice, Coca-Cola, still water, sparkling water, and wine bottles.
-Note: Some labels and the contents of a few jars/tubs cannot be read clearly from the photo. Do not rely on an unidentified jar or prepared salad for Day 3.
+- Skyr yoghurt.
+- Strawberries.
+- Grapes.
+- Pineapple chunks.
+- Apples and other yellow/orange fruits.
+- Milk.
+- Almond milk (excluded from meals).
+- Orange juice.
+- Eggs.
+- Ham and sliced cold cuts.
+- Cheese slices and blocks.
+- St Môret cream cheese.
+- Other yoghurt and dairy products.
+- Lettuce and mixed leafy greens.
+- Shredded carrots.
+- Whole carrots.
+- Cherry tomatoes.
+- Red and green bell peppers.
+- Olives.
+- Pickles.
+- Prepared vegetable and mixed salads.
+- Mustard.
+- Ketchup.
+- Mayonnaise.
+- Pesto (excluded from all meals).
+- Other jars and spreads (ingredients to be checked).
+- Coca-Cola.
+- Still and sparkling water.
 
 DINNERS FOR THE NEXT 5 DAYS
-| Day   | Dish | People | Fridge items used | Preparation time |
-|-------|------|---------|-------------------|------------------|
-| Day 1 | Ham, cheese and vegetable quesadillas, with a side salad; strawberries with Skyr for dessert | 4 | Ham/cold cuts, cheese, lettuce, carrots, cherry tomatoes, strawberries, Skyr | 20 min |
-| Day 2 | Creamy tomato and soft-cheese pasta, with a simple green salad | 4 | Cherry tomatoes, St Môret/soft cheese, other cheese, lettuce, carrots | 25 min |
-| Day 3 | Nut-free chicken, pepper and carrot rice skillet, with lemon and olive oil | 5 | Bell peppers, carrots, cherry tomatoes, lettuce (as a plain side salad) | 30 min |
-| Day 4 | Cheese and vegetable omelette, with chopped salad and fresh fruit | 4 | Eggs, cheese, bell peppers, cherry tomatoes, lettuce, carrots, grapes/other fruit | 20 min |
-| Day 5 | Tuna, potato and egg salad bowls with olives and lemon dressing | 4 | Eggs, olives/pickles, lettuce, cherry tomatoes, carrots, yoghurt (optional dressing), pineapple/grapes | 30 min |
+
+| Day | Dish | People | Fridge items used | Preparation time |
+|-------|------|--------|-------------------|------------------|
+| Day 1 | Ham and cheese quesadillas with fresh salad | 4 | Ham, cheese, lettuce, cherry tomatoes, carrots | 20 minutes |
+| Day 2 | Creamy tomato and cheese pasta with fresh salad | 4 | Cherry tomatoes, St Môret, cheese, lettuce | 25 minutes |
+| Day 3 | Chicken and vegetable rice with peppers and carrots | 5 | Red and green peppers, carrots, cherry tomatoes | 30 minutes |
+| Day 4 | Cheese and vegetable omelette with fresh salad and fruit | 4 | Eggs, cheese, peppers, lettuce, carrots, strawberries | 20 minutes |
+| Day 5 | Loaded baked potatoes with ham, cheese and fresh salad | 4 | Ham, cheese, lettuce, cherry tomatoes, carrots, yoghurt | 30 minutes |
 
 SHOPPING LIST
-Aisle: Produce
+
+Aisle: Bakery and wraps
 | Item | Estimated price (JOD) |
-|------|-----------------------|
-| Onions (1 kg) | 0.75 |
-| Garlic (1 bulb) | 0.25 |
-| Lemons (3) | 0.60 |
-| Potatoes (2 kg) | 1.50 |
+|------|------------------------------------|
+| Tortilla wraps (1 pack) | 1.50 |
 
 Aisle: Meat and poultry
 | Item | Estimated price (JOD) |
-|------|-----------------------|
+|------|------------------------------------|
 | Boneless chicken (1 kg) | 5.50 |
 
-Aisle: Dry grocery and canned food
+Aisle: Dry food and pasta
 | Item | Estimated price (JOD) |
-|------|-----------------------|
-| Tortilla wraps (1 pack, about 8) | 1.50 |
+|------|------------------------------------|
 | Pasta (500 g) | 0.70 |
-| Tomato passata (about 500 g) | 0.75 |
 | Rice (1 kg) | 1.60 |
-| Tuna (2 cans) | 2.00 |
 
-Aisle: Cooking oil and seasonings
+Aisle: Vegetables
 | Item | Estimated price (JOD) |
-|------|-----------------------|
-| Cooking oil (1 L) | 2.25 |
-| Salt (small pack) | 0.20 |
-| Ground cumin (small pack) | 0.40 |
-| Paprika (small pack) | 0.45 |
-| Black pepper (small pack) | 0.60 |
+|------|------------------------------------|
+| Potatoes (2 kg) | 1.50 |
+| Onions (1 kg) | 0.75 |
+| Garlic (1 bulb) | 0.25 |
+| Lemons (3) | 0.60 |
 
-Total: 19.05 JOD (estimated; about €24.83). Budget limit: €60 (about 46.03 JOD on 7 December 2026).
+Aisle: Canned food and sauces
+| Item | Estimated price (JOD) |
+|------|------------------------------------|
+| Tomato passata (500 g) | 0.75 |
+
+Aisle: Cooking ingredients
+| Item | Estimated price (JOD) |
+|------|------------------------------------|
+| Cooking oil (1 L) | 2.25 |
+| Salt | 0.20 |
+| Black pepper | 0.60 |
+| Paprika | 0.45 |
+| Ground cumin | 0.40 |
+
+Total: 16.85 JOD
+
+NUT-FREE FOOD PRECAUTIONS
+- All five dinners are planned without nuts.
+- Do not use pesto or almond milk.
+- Check the ingredients and allergen labels of tortilla wraps, sauces, cheese and other packaged products.
+- Avoid products that contain nuts or may contain traces of nuts.
+- Use clean cooking utensils, pans and preparation surfaces.
+- Do not use unidentified spreads or sauces.
