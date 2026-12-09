@@ -47,51 +47,49 @@ HOUSEHOLD TASTES AND HABITS
 
 DINNERS FOR THE NEXT 5 DAYS
 
-| Day | Dish | People | Fridge items used | Preparation time |
-|-------|------|--------|-------------------|------------------|
-| Day 1 | Ham and cheese omelette with fresh garden salad and fruit | 4 | Eggs, ham, cheese, lettuce, cherry tomatoes, grated carrots, Skyr and strawberries | 20 minutes |
-| Day 2 | Creamy ham and tomato pasta with cheese and a side salad | 4 | Ham, cream cheese, cherry tomatoes, lettuce, cheese and salad vegetables | 25 minutes |
-| Day 3 | Nut-free shakshuka with eggs, tomatoes and bell peppers, served with bread, olives and fresh salad | 5 | Eggs, bell peppers, cherry tomatoes, cheese, olives, lettuce and carrots | 30 minutes |
+| Day   | Dish                                                                                              | People | Fridge items used                                                                  | Preparation time |
+|-------|---------------------------------------------------------------------------------------------------|--------|------------------------------------------------------------------------------------|------------------|
+| Day 1 | Ham and cheese omelette with fresh garden salad and fruit                                         | 4      | Eggs, ham, cheese, lettuce, cherry tomatoes, grated carrots, Skyr and strawberries | 20 minutes       |
+| Day 2 | Creamy ham and tomato pasta with cheese and a side salad                                          | 4      | Ham, cream cheese, cherry tomatoes, lettuce, cheese and salad vegetables            | 25 minutes       |
+| Day 3 | Nut-free shakshuka with eggs, tomatoes and bell peppers, served with bread, olives and fresh salad | 5      | Eggs, bell peppers, cherry tomatoes, cheese, olives, lettuce and carrots            | 30 minutes       |
 | Day 4 | Ham and cheese vegetable wraps with lettuce, grated carrots and tomatoes, served with yogurt and fruit | 4 | Ham, cheese, lettuce, carrots, cherry tomatoes, Skyr, strawberries and apples | 20 minutes |
-| Day 5 | Homemade vegetable and egg fried rice with carrots, bell peppers and a mild soy sauce seasoning | 4 | Eggs, carrots, red and green bell peppers, cherry tomatoes and available vegetables | 25 minutes |
-
+| Day 5 | Homemade vegetable and egg fried rice with carrots, bell peppers and a mild soy sauce seasoning   | 4      | Eggs, carrots, red and green bell peppers, cherry tomatoes and available vegetables | 25 minutes       |
 SHOPPING LIST
 
-Aisle: Bakery
-| Item | Estimated price (JOD) |
-|------|------------------------------------|
-| Pita bread (2 packs) | 1.00 |
-| Tortilla wraps (1 pack) | 1.25 |
+AISLE: BAKERY
+| Item                       | Estimated price (JOD) |
+|----------------------------|-----------------------|
+| Pita bread (2 packs)       | 1.00                  |
+| Tortilla wraps (1 pack)    | 1.25                  |
 
-Aisle: Pasta and Rice
-| Item | Estimated price (JOD) |
-|------|------------------------------------|
-| Pasta (500 g) | 0.85 |
-| Rice (1 kg) | 1.25 |
+AISLE: PASTA AND RICE
+| Item                       | Estimated price (JOD) |
+|----------------------------|-----------------------|
+| Pasta (500 g)              | 0.85                  |
+| Rice (1 kg)                | 1.25                  |
 
-Aisle: Canned Goods
-| Item | Estimated price (JOD) |
-|------|------------------------------------|
-| Chopped tomatoes (2 cans) | 1.00 |
+AISLE: CANNED GOODS
+| Item                       | Estimated price (JOD) |
+|----------------------------|-----------------------|
+| Chopped tomatoes (2 cans)  | 1.00                  |
 
-Aisle: Fresh Produce
-| Item | Estimated price (JOD) |
-|------|------------------------------------|
-| Onions (1 kg) | 0.60 |
-| Garlic (1 bulb) | 0.25 |
+AISLE: FRESH PRODUCE
+| Item                       | Estimated price (JOD) |
+|----------------------------|-----------------------|
+| Onions (1 kg)              | 0.60                  |
+| Garlic (1 bulb)            | 0.25                  |
 
-Aisle: Dairy and Eggs
-| Item | Estimated price (JOD) |
-|------|------------------------------------|
-| Eggs (1 dozen) | 1.50 |
+AISLE: DAIRY AND EGGS
+| Item                       | Estimated price (JOD) |
+|----------------------------|-----------------------|
+| Eggs (1 dozen)             | 1.50                  |
 
-Aisle: Sauces and Condiments
-| Item | Estimated price (JOD) |
-|------|------------------------------------|
-| Mild soy sauce (1 small bottle) | 1.25 |
+AISLE: SAUCES AND CONDIMENTS
+| Item                       | Estimated price (JOD) |
+|----------------------------|-----------------------|
+| Mild soy sauce (1 small bottle) | 1.25             |
 
 TOTAL: 8.95 JOD
-
 BUDGET CHECK
 
 - Maximum budget: 46.18 JOD (equivalent to €60).
