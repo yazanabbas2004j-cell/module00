@@ -33,12 +33,11 @@
 # 4. FORBIDDEN CLAUSES
 
 | Lease clause (article) | What it says | Housing Code article that forbids it |
-|---|---|---|
+|------------------------|--------------|--------------------------------------|
 | Article 4.1 – Method of payment | Requires the tenant to pay rent exclusively by direct debit. | Article L-220 (a) |
 | Article 4.2 – Late payment | Imposes a penalty of 10% of the rent for every week of delay. | Article L-220 (b) |
 | Article 7.3 – Insurance | Requires the tenant to use VOGON INSURANCE, chosen by the landlord. | Article L-220 (d) |
 | Article 7.5 – Pets | Completely forbids keeping any pets in the home. | Article L-220 (c) |
-
 **Conclusion:**
 
 The tenant is entitled to a reduced one-month notice period. The rental agreement contains four forbidden clauses under Article L-220 of the Galactic Union Housing Code. These clauses are considered unwritten and have no legal effect. The rest of the rental agreement remains valid.
