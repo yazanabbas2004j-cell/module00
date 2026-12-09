@@ -6,21 +6,21 @@
 
 # 2. REDUCED NOTICE PERIOD
 
-- **Possible: YES**
-- **Reason(s):**
+- Possible: YES
+- Reason(s):
   1. The tenant lives in Light City, which is classified as a high-demand rental area.
   2. The tenant's employer, Lumio, is relocating its headquarters to Magrathea, and the tenant has decided to relocate with the company.
-- **Article(s) of the Housing Code:**
+- Article(s) of the Housing Code:
   - Article L-213: The notice period is reduced to ONE (1) MONTH when the home is in a high-demand rental area or when the tenant is relocated by their employer.
   - Article L-213 also requires the tenant to state the reason in the notice letter and provide supporting proof.
 
 # 3. EARLIEST DEPARTURE
 
-- **Letter sent:** Today, 8 December 2026.
-- **Estimated receipt by the landlord:** In approximately 2 days (10 December 2026).
-- **Earliest possible departure:** 10 January 2027.
-- **Compatible with the move in 5 weeks:** YES.
-- **Explanation:**
+- Letter sent:Today, 8 December 2026.
+- Estimated receipt by the landlord:In approximately 2 days (10 December 2026).
+- Earliest possible departure: 10 January 2027.
+- Compatible with the move in 5 weeks: YES.
+- Explanation:
 
   According to Article L-214, the notice period starts on the day the landlord receives the notice letter.
 
